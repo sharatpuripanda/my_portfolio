@@ -1,0 +1,9 @@
+.contact-page .ctas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.contact-page p {
+    color: #d7e6fb
+}
